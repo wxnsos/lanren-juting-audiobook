@@ -1,0 +1,14 @@
+{
+  "appId": "com.lanren.juting",
+  "appName": "懒人聚听",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#FF5A26"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
